@@ -1,0 +1,152 @@
+/* =========================
+   見た目の設定（CSS）
+========================= */
+
+/* ページ全体 */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Yu Gothic", "Meiryo", sans-serif;
+  color: #222222;
+  margin: 0;
+  padding: 20px;
+
+  /* 競馬の写真を背景にする */
+  background-image: url("background.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+
+  min-height: 100vh;
+}
+
+/* アプリ全体 */
+.container {
+  max-width: 480px;
+  width: 100%;
+  margin: 0 auto;
+  text-align: center;
+
+  /* 半透明の白い背景 */
+  background-color: rgba(255, 255, 255, 0.92);
+
+  padding: 20px;
+  border-radius: 15px;
+}
+
+/* タイトル */
+h1 {
+  font-size: 26px;
+}
+
+/* 上部の画像 */
+.main-image {
+  width: 120px;
+  max-width: 100%;
+  height: auto;
+  margin-bottom: 15px;
+}
+
+/* 入力欄と追加ボタン */
+.input-area {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+/* 入力欄 */
+input[type="text"] {
+  flex: 1;
+  min-width: 0;
+  padding: 12px;
+  font-size: 16px;
+  border: 1px solid #888888;
+  border-radius: 5px;
+}
+
+/* ニンジン色の追加ボタン */
+#addButton {
+  background-color: #ff8c24;
+  color: white;
+  border: 2px solid #d96b12;
+  border-radius: 25px;
+  padding: 10px 16px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  min-height: 44px;
+}
+
+/* 追加ボタンにマウスを乗せたとき */
+#addButton:hover {
+  background-color: #e97813;
+}
+
+/* 削除ボタン */
+.delete-button {
+  background-color: #eeeeee;
+  color: #222222;
+  border: 1px solid #888888;
+  border-radius: 5px;
+  padding: 10px 16px;
+  min-height: 44px;
+  cursor: pointer;
+}
+
+/* 削除ボタンにマウスを乗せたとき */
+.delete-button:hover {
+  background-color: #cccccc;
+}
+
+/* キーボード操作時の枠線 */
+input:focus-visible,
+button:focus-visible {
+  outline: 3px solid #2463b5;
+  outline-offset: 3px;
+}
+
+/* やることの各行 */
+.todo-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 4px;
+  border-bottom: 1px solid #cccccc;
+  text-align: left;
+}
+
+/* チェックボックス */
+.todo-item input[type="checkbox"] {
+  width: 22px;
+  height: 22px;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+/* やることの文字 */
+.todo-text {
+  flex: 1;
+  overflow-wrap: anywhere;
+}
+
+/* 完了したとき */
+.completed {
+  text-decoration: line-through;
+  color: #777777;
+}
+
+/* やることがないとき */
+.empty-message {
+  padding: 20px 0;
+  color: #555555;
+}
+
+/* 残りの件数 */
+#count {
+  text-align: right;
+  font-weight: bold;
+  margin-top: 16px;
+}
